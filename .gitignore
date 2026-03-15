@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env
+.env.*
+.venv/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Data
+data/raw/*
+data/interim/*
+data/processed/*
+data/features/*
+data/labels/*
+data/datasets/*
+data/artifacts/*
+
+!data/**/.gitkeep
+
+# Experiments
+experiments/runs/*
+experiments/snapshots/*
+experiments/comparisons/*
+
+!experiments/**/.gitkeep
+
+# Reports
+reports/research/*
+reports/backtests/*
+reports/validation/*
+reports/diagnostics/*
+
+!reports/**/.gitkeep
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Models
+*.pkl
+*.joblib
+*.onnx
+
+# Temporary
+tmp/
+temp/
