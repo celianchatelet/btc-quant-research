@@ -1,172 +1,225 @@
-
 # BTC Quant Institutional
 
 Institutional-grade quantitative research framework for Bitcoin and crypto markets.
 
-This project is designed as a **professional research platform** similar to the internal frameworks used by quantitative trading desks, hedge funds, and prop trading firms.
+This project aims to reproduce the **research infrastructure used by quantitative trading desks, hedge funds, and proprietary trading firms**, adapted for systematic crypto market research.
 
-The goal is **not to build a simple trading bot**, but to create a **robust and reproducible quantitative research environment**.
+The objective is **not to build a simple trading bot**, but to create a **robust, modular, and reproducible research environment for developing and validating trading strategies**.
 
-The framework focuses on:
+---
 
-- reliable datasets
-- reproducible experiments
-- robust alpha research
-- realistic backtesting
-- rigorous validation
-- professional performance analytics
+# Project Goals
 
+This framework focuses on building a **professional quantitative research workflow**, including:
+
+• reliable dataset pipelines  
+• modular feature engineering  
+• systematic label generation  
+• alpha model experimentation  
+• realistic backtesting  
+• execution simulation  
+• robust validation methods  
+• professional performance analytics  
+
+The goal is to enable **rigorous alpha research under realistic assumptions**.
 
 ---
 
 # Core Philosophy
 
-This framework follows several core principles used in institutional quantitative research:
+This framework follows principles commonly used in institutional quantitative research.
 
-**Robustness > Complexity**
+### Robustness > Complexity
 
 Simple models that survive validation are preferred over complex models that overfit.
 
-**Validation > Optimization**
+### Validation > Optimization
 
-Strategies must be tested with proper out-of-sample validation.
+Strategies must pass strict out-of-sample validation.
 
-**Realism > Apparent Performance**
+### Realism > Apparent Performance
 
 Backtests must simulate realistic execution assumptions.
 
-**Interpretability > Black Boxes**
+### Interpretability > Black Boxes
 
-Understandable models are preferred over opaque ones unless the gain is significant.
-
+Understandable models are preferred unless complexity clearly improves performance.
 
 ---
 
-# Project Scope
+# Research Universe
 
-Initial research universe:
+Initial scope:
 
-- Asset: **Bitcoin (BTC)**
-- Timeframe: **1H**
-- Data: **OHLCV**
+Asset  
+• Bitcoin (BTC)
+
+Timeframe  
+• 1H candles
+
+Data  
+• OHLCV market data
 
 Future extensions may include:
 
-- ETH and additional crypto assets
-- funding rates
-- open interest
-- liquidations
-- order flow proxies
-- volume profile
-- order book data
-
+• Ethereum and additional crypto assets  
+• funding rates  
+• open interest  
+• liquidations  
+• order flow proxies  
+• volume profile  
+• order book signals  
 
 ---
 
 # System Architecture
 
-The framework is organized into several layers:
+The framework is organized into modular research layers.
 
-### DATA LAYER
+
+Market Data
+↓
+Dataset Pipeline
+↓
+Feature Engineering
+↓
+Label Generation
+↓
+Alpha Models
+↓
+Portfolio Construction
+↓
+Execution Simulation
+↓
+Backtesting Engine
+↓
+Performance Analytics
+↓
+Validation
+↓
+Research Reports
+
+
+Each component is separated into independent modules to ensure **modularity, reproducibility, and extensibility**.
+
+---
+
+# Architecture Layers
+
+## Data Layer
 
 Responsible for:
 
-- data ingestion
-- data validation
-- data cleaning
-- dataset construction
+• data ingestion  
+• data validation  
+• data cleaning  
+• dataset construction  
 
-### FEATURE ENGINEERING
+---
 
-Builds quantitative features such as:
+## Feature Engineering
 
-- returns
-- momentum
-- volatility
-- trend
-- mean reversion
-- microstructure proxies
-- regime indicators
+Generates quantitative signals such as:
 
-### LABELING
+• returns  
+• momentum  
+• volatility  
+• trend indicators  
+• mean reversion signals  
+• microstructure proxies  
+• regime indicators  
+
+---
+
+## Label Generation
 
 Defines prediction targets:
 
-- forward returns
-- classification labels
-- triple barrier events
-- meta-labeling
+• forward returns  
+• classification labels  
+• triple barrier events  
+• meta-labeling  
 
-### ALPHA MODELS
+---
 
-Different strategy families:
+## Alpha Models
 
-- momentum models
-- mean reversion models
-- trend following
-- breakout models
-- factor models
-- volatility models
-- regime detection
-- machine learning models
+Research framework for multiple strategy families:
 
-### PORTFOLIO LAYER
+• momentum strategies  
+• mean reversion strategies  
+• trend following models  
+• breakout models  
+• factor models  
+• volatility strategies  
+• regime detection models  
+• machine learning models  
 
-Transforms signals into positions:
+---
 
-- position sizing
-- volatility targeting
-- exposure control
-- drawdown control
+## Portfolio Layer
 
-### EXECUTION LAYER
+Transforms signals into tradable positions:
 
-Simulates realistic trading:
+• position sizing  
+• volatility targeting  
+• exposure control  
+• drawdown limits  
 
-- orders
-- fills
-- slippage
-- spread
-- transaction costs
-- latency assumptions
+---
 
-### BACKTESTING ENGINE
+## Execution Layer
+
+Simulates realistic trading conditions:
+
+• orders  
+• fills  
+• spread  
+• slippage  
+• transaction costs  
+• latency assumptions  
+
+---
+
+## Backtesting Engine
 
 Runs strategy simulations with:
 
-- realistic execution
-- portfolio state management
-- result tracking
+• realistic execution assumptions  
+• portfolio state management  
+• trade tracking  
+• performance logging  
 
-### ANALYTICS
+---
 
-Evaluates strategy performance:
+## Analytics
 
-- Sharpe ratio
-- Sortino ratio
-- drawdowns
-- trade statistics
-- tail risk
-- attribution
+Evaluates strategy performance using:
 
-### VALIDATION
+• Sharpe ratio  
+• Sortino ratio  
+• drawdown analysis  
+• trade statistics  
+• tail risk metrics  
+• performance attribution  
 
-Tests robustness with:
+---
 
-- walk-forward analysis
-- temporal cross-validation
-- Monte Carlo simulation
-- stress testing
-- sensitivity analysis
+## Validation
 
-### REPORTING
+Ensures strategy robustness using:
+
+• walk-forward validation  
+• temporal cross-validation  
+• Monte Carlo simulations  
+• stress testing  
+• parameter sensitivity analysis  
+
+---
+
+## Reporting
 
 Generates research reports and diagnostics.
-
-### LIVE LAYER
-
-Future paper trading and live readiness.
-
 
 ---
 
@@ -178,16 +231,13 @@ btc_quant_institutional/
 README.md
 pyproject.toml
 requirements.txt
-.gitignore
 .env.example
 
 configs/
-
 data/
-
-reports/
-
 experiments/
+reports/
+notebooks/
 
 scripts/
 
@@ -215,7 +265,8 @@ tests/
 Clone the repository:
 
 
-git clone <repo-url>
+git clone https://github.com/celianchatelet/btc-quant-research.git
+
 cd btc_quant_institutional
 
 
@@ -232,23 +283,22 @@ Install dependencies:
 pip install -r requirements.txt
 
 
-Create environment file:
+Create environment configuration:
 
 
 cp .env.example .env
-
 
 
 ---
 
 # Research Workflow
 
-The research workflow follows a strict pipeline to prevent biases.
+The research process follows a strict pipeline to prevent biases.
 
 
-raw data
+raw market data
 ↓
-cleaning
+data cleaning
 ↓
 dataset construction
 ↓
@@ -268,67 +318,73 @@ performance analytics
 ↓
 validation
 ↓
-research report
-
-
-Each stage is implemented in separate modules to ensure modularity.
+research reporting
 
 
 ---
 
 # Backtesting Principles
 
-The framework is designed to avoid the most common sources of bias.
+The framework is designed to avoid common pitfalls in quantitative research.
 
 ### Lookahead Bias
 
-Signals cannot use future data.
+Signals cannot use future information.
 
 ### Data Leakage
 
-Training and validation must be properly separated.
+Training and validation data must remain strictly separated.
 
 ### Unrealistic Execution
 
-Backtests must include:
+Backtests include:
 
-- commissions
-- spread
-- slippage
+• commissions  
+• spread  
+• slippage  
 
 ### Overfitting
 
-Strategies must be validated using:
+Strategies must pass:
 
-- out-of-sample testing
-- walk-forward analysis
-- stability checks
-
+• out-of-sample testing  
+• walk-forward validation  
+• robustness checks  
 
 ---
 
-# Minimum Metrics
+# Performance Metrics
 
-Strategies must be evaluated using a full set of performance metrics:
+Strategies are evaluated using a comprehensive metric set.
 
-- total return
-- CAGR
-- volatility
-- Sharpe ratio
-- Sortino ratio
-- Calmar ratio
-- maximum drawdown
-- drawdown duration
-- profit factor
-- expectancy
-- hit rate
-- turnover
-- exposure
-- skew
-- kurtosis
-- VaR
-- CVaR
+Core metrics:
 
+• total return  
+• CAGR  
+• volatility  
+• Sharpe ratio  
+• Sortino ratio  
+• Calmar ratio  
+
+Risk metrics:
+
+• maximum drawdown  
+• drawdown duration  
+• Value-at-Risk (VaR)  
+• Conditional VaR (CVaR)  
+
+Trade metrics:
+
+• hit rate  
+• expectancy  
+• profit factor  
+• turnover  
+• exposure  
+
+Distribution metrics:
+
+• skewness  
+• kurtosis  
 
 ---
 
@@ -336,74 +392,58 @@ Strategies must be evaluated using a full set of performance metrics:
 
 The initial MVP includes:
 
-- BTC only
-- 1H timeframe
-- OHLCV data
-- robust dataset pipeline
-- feature pipeline
-- basic labels
-- 3–5 baseline strategies
-- realistic backtest engine
-- professional performance metrics
-- walk-forward validation
-- basic stress tests
-- research reporting
+• BTC only  
+• 1H timeframe  
+• OHLCV data  
+• dataset pipeline  
+• feature engineering pipeline  
+• basic labels  
+• baseline strategies  
+• realistic backtest engine  
+• performance analytics  
+• walk-forward validation  
 
-The MVP intentionally excludes:
+Excluded from MVP:
 
-- reinforcement learning
-- high-frequency trading
-- order book depth models
-- multi-asset portfolio allocation
-- massive hyperparameter optimization
-
+• reinforcement learning  
+• high-frequency trading  
+• order book depth modeling  
+• large-scale hyperparameter optimization  
 
 ---
 
 # Development Principles
 
-Code must be:
+All code must be:
 
-- modular
-- testable
-- reproducible
-- documented
+• modular  
+• testable  
+• reproducible  
+• documented  
 
-All experiments must be reproducible with:
+Experiments must be reproducible through:
 
-- fixed random seeds
-- saved configurations
-- versioned datasets
-
+• fixed random seeds  
+• versioned datasets  
+• configuration files  
 
 ---
 
 # Future Extensions
 
-Possible future extensions include:
+Potential extensions include:
 
-- machine learning alpha models
-- ensemble strategies
-- regime detection models
-- portfolio allocation across strategies
-- paper trading
-- live trading infrastructure
-
-
----
-
-# License
-
-Internal research framework.
+• machine learning alpha models  
+• ensemble strategies  
+• regime detection models  
+• multi-strategy portfolio allocation  
+• paper trading  
+• live trading infrastructure  
 
 ---
 
 # Author
 
-Célian Chatelet  
+**Célian Chatelet**  
 Aerospace Engineering Student — IPSA  
 Quantitative Research & Crypto Markets
-=======
-# btc-quant-research
-Modular quantitative research framework for algorithmic trading on Bitcoin markets
-
