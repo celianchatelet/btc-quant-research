@@ -1,3 +1,4 @@
+
 # BTC Quant Institutional
 
 Institutional-grade quantitative research framework for Bitcoin and crypto markets.
@@ -402,3 +403,7 @@ Internal research framework.
 Célian Chatelet  
 Aerospace Engineering Student — IPSA  
 Quantitative Research & Crypto Markets
+=======
+# btc-quant-research
+Modular quantitative research framework for algorithmic trading on Bitcoin markets
+
